@@ -413,6 +413,7 @@ th.num, td.num { text-align: right; }
   html { scroll-padding-top: 66px; }
   .wrap { padding: 0 18px; }
   .hero { padding: 34px 0 30px; }
+  .hero-visual img { aspect-ratio: 5 / 4; object-position: center 42%; }
   .section { padding: 46px 0; }
   h1 { font-size: 2rem; }
   .lede { font-size: 16px; }
