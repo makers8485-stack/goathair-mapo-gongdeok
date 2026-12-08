@@ -9,7 +9,12 @@
 <body>
 <div class="clip"><iframe id="f" src="./?v=m2" title="mobile preview"></iframe></div>
 <script>
-  var y = parseInt((location.hash||'#0').slice(1),10)||0;
-  document.getElementById('f').style.transform = 'translateY(-'+y+'px)';
+  var h = (location.hash||'#0').slice(1);
+  var f = document.getElementById('f');
+  if (h.indexOf('bar') === 0) { f.style.height = '900px'; }
+  else {
+    var y = parseInt(h,10)||0;
+    f.style.transform = 'translateY(-'+y+'px)';
+  }
 </script>
 </body></html>
