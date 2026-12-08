@@ -1,0 +1,33 @@
+# 고트헤어 마포공덕점 공식 홈페이지
+User-agent: *
+Allow: /
+
+# AI 검색·요약 에이전트 허용
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://makers8485-stack.github.io/goathair-mapo-gongdeok/sitemap.xml
