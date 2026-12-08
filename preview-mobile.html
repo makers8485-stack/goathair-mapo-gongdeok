@@ -13,9 +13,17 @@
 </head>
 <body>
 <div class="row">
-  <div class="phone"><div class="cap">index.html — 첫 화면</div><iframe src="index.html" title="mobile home top"></iframe></div>
-  <div class="phone"><div class="cap">index.html — 인기 시술</div><iframe src="index.html#treatments" title="mobile treatments"></iframe></div>
-  <div class="phone"><div class="cap">index.html — 뿌리볼륨펌 안내</div><iframe src="index.html#root-perm" title="mobile root perm"></iframe></div>
+  <div class="phone"><div class="cap">index.html — 첫 화면</div><iframe data-scroll="0" src="index.html" title="mobile home top"></iframe></div>
+  <div class="phone"><div class="cap">index.html — 인기 시술</div><iframe data-scroll="980" src="index.html" title="mobile treatments"></iframe></div>
+  <div class="phone"><div class="cap">index.html — 뿌리볼륨펌 안내</div><iframe data-scroll="2950" src="index.html" title="mobile root perm"></iframe></div>
 </div>
+<script>
+  document.querySelectorAll('iframe').forEach(function (f) {
+    f.addEventListener('load', function () {
+      var y = parseInt(f.dataset.scroll || '0', 10);
+      setTimeout(function () { f.contentWindow.scrollTo(0, y); }, 300);
+    });
+  });
+</script>
 </body>
 </html>
