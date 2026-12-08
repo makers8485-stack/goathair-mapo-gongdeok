@@ -34,7 +34,7 @@
 | `card-men-perm.jpg` | 네이버 플레이스 스타일 ‘필러스 아이롱펌’ | 남자 아이롱웨이브펌 |
 | `card-women-cut.jpg` | 네이버 플레이스 앨범 ‘여자컷’ 사진(nb04) | 레이어드·디자인 컷 |
 | `card-clinic.jpg` | 원장 촬영 클리닉 영상 컷(2026-12-06) | 손상모 클리닉 |
-| `card-root-perm.jpg` | 네이버 플레이스 ‘뿌리펌’ 메뉴 사진(nb05) | 뿌리볼륨펌 |
+| `card-root-perm.jpg` | 아지비 ‘뿌리펌’ 메뉴 사진(네이버 플레이스 앨범 nb05) | 뿌리볼륨펌 |
 | `gallery-long-wave.jpg` | 원장 신규 촬영(2026-12-08 IMG_8876) | 여자 레이어드 웨이브 |
 | `gallery-magic-setting.jpg` | 네이버 플레이스 스타일 ‘긴머리 레이어드 로우펌’ | 매직셋팅 |
 | `gallery-bob-perm.jpg` | 네이버 플레이스 스타일 ‘러프펌’ | 단발 펌 |
@@ -42,7 +42,7 @@
 | `gallery-men-cut.jpg` | 네이버 플레이스 앨범 ‘남자 스타일링’ 사진(nb07) | 남자 댄디컷 |
 | `gallery-women-cut.jpg` | 네이버 플레이스 앨범 ‘여자컷’ 사진(nb04) | 여자 레이어드·태슬컷 |
 | `gallery-color.jpg` | 네이버 플레이스 스타일 ‘이너블리치’ | 염색 |
-| `gallery-root-perm.jpg` | 네이버 플레이스 ‘뿌리펌’ 메뉴 사진(nb05) | 뿌리볼륨펌 |
+| `gallery-root-perm.jpg` | 아지비 ‘뿌리펌’ 메뉴 사진(네이버 플레이스 앨범 nb05) | 뿌리볼륨펌 |
 
 제거한 사진: `hero-volume-perm.jpg`, `volume-perm-texture.jpg`(`goathair_photos/perm05` 유래), `men-wave-perm.jpg`, `men-perm-texture.jpg`(`perm20` 유래), `men-dandy-cut.jpg`, `hush-layer-cut.jpg`, `short-crop-cut.jpg`, `clinic-shine.jpg`(모두 12-08 이전 구성).
 
