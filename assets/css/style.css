@@ -579,3 +579,43 @@ th.num, td.num { text-align: right; }
   .root-note-body { padding: 26px 22px; }
   .hero-cap { text-align: left; }
 }
+
+/* ---------- direct booking (0% fee) ---------- */
+.booking-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+}
+.booking-card { display: flex; flex-direction: column; }
+.booking-badge {
+  align-self: flex-start; display: inline-block;
+  margin-bottom: 10px; padding: 3px 10px; border-radius: 999px;
+  background: var(--terra-tint); color: var(--terra-dark);
+  font-size: 12px; font-weight: 800; letter-spacing: .02em;
+}
+.booking-card h3 { margin: 0 0 6px; }
+.booking-card p { flex: 1 1 auto; }
+.booking-actions {
+  display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px;
+}
+.booking-alt {
+  margin-top: 26px; padding: 22px 24px;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.booking-alt h3 { margin: 0 0 6px; font-size: 1.02rem; }
+.booking-alt p { margin: 0; color: var(--muted); font-size: 14.5px; }
+.booking-alt-links {
+  display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none;
+}
+.booking-alt-links a {
+  display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px;
+  border: 1px solid var(--line-2); border-radius: 999px;
+  font-size: 14px; font-weight: 600; color: var(--ink-2); text-decoration: none;
+}
+.booking-alt-links a:hover { border-color: var(--ink); color: var(--ink); }
+.booking-alt .booking-alt-note { margin-top: 14px; font-size: 13.5px; }
+@media (max-width: 980px) {
+  .booking-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .booking-grid { grid-template-columns: 1fr; }
+  .booking-alt { padding: 18px 18px; }
+}
